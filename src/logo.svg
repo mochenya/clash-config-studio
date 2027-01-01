@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#101013" stroke-linejoin="round" stroke-linecap="round">
+  <path fill="#78afff" stroke-width="3.5" d="M6 44V12Q6 6 12 9L27 21H37L52 9Q58 6 58 12V44A13 13 0 0 1 45 57H19A13 13 0 0 1 6 44Z"/>
+  <path stroke-width="7" d="M20 30v6m24-6v6"/>
+  <path stroke-width="2.6" d="M27 44l2.5 3 2.5-2.5 2.5 2.5 2.5-3"/>
+  <defs><path id="whiskers" d="M4 43h12M6 51l10-3m44-5H48m10 8-10-3"/></defs>
+  <use href="#whiskers" stroke-width="6"/>
+  <use href="#whiskers" stroke="#ffca19" stroke-width="2.8"/>
+</svg>

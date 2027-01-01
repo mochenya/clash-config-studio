@@ -427,19 +427,19 @@ rule-providers:
   # 隐私遥测屏蔽
   privacy_telemetry:
     <<: *domain_mrs
-    url: "https://fastly.jsdelivr.net/gh/mochenya/myself_mihomo_rules_bin@main/providers/privacy-telemetry.mrs"
+    url: "https://fastly.jsdelivr.net/gh/mochenya/clash-config-studio@main/providers/privacy-telemetry.mrs"
     path: "./ruleset/mochen/privacy-telemetry.mrs"
 
   # Ollama 模型下载域名（Fake-IP 过滤）
   ollama:
     <<: *domain_mrs
-    url: "https://fastly.jsdelivr.net/gh/mochenya/myself_mihomo_rules_bin@main/providers/ollama.mrs"
+    url: "https://fastly.jsdelivr.net/gh/mochenya/clash-config-studio@main/providers/ollama.mrs"
     path: "./ruleset/mochen/ollama.mrs"
 
   # 自用过滤
   filter:
     <<: *domain_mrs
-    url: https://fastly.jsdelivr.net/gh/mochenya/myself_mihomo_rules_bin@main/providers/filter.mrs
+    url: https://fastly.jsdelivr.net/gh/mochenya/clash-config-studio@main/providers/filter.mrs
     path: "./ruleset/mochen/filter.mrs"
 
 # 路由规则（从上到下匹配）

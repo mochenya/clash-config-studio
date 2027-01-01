@@ -1,2 +1,6 @@
 # 自用
 configs/yaml/*.deploy.yaml
+
+node_modules/
+dist/
+.generated/
