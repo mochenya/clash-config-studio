@@ -68,6 +68,26 @@ proxy-providers:
     override:
       additional-prefix: "[❄️] "
 
+sniffer:
+  enable: true
+  force-dns-mapping: false # 已有 DNS 映射时不强制嗅探
+  parse-pure-ip: true
+  override-destination: false # 保留原始连接目标
+  sniff:
+    HTTP:
+      ports: [80, 8080]
+    TLS:
+      ports: [443, 8443]
+    QUIC:
+      ports: [443, 8443]
+  skip-dst-address:
+    - "rule-set:private_ip"
+  skip-domain:
+    - "Mijia Cloud"
+    - "+.mi.com"
+    - "+.xiaomi.com"
+    - "+.push.apple.com"
+
 # DNS 解析设置
 dns:
   enable: true
