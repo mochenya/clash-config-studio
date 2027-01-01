@@ -24,6 +24,7 @@ geox-url:
 
 # 代理订阅
 provider-base: &provider-base
+  proxy: DIRECT
   type: http
   interval: 86400
   exclude-filter: "(?i)剩余流量|到期时间|套餐到期|订阅更新"
