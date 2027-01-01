@@ -84,7 +84,6 @@ dns:
   fake-ip-filter: # Fake-IP 过滤列表 (直接返回真实IP的域名)
     - "rule-set:fake_ip_filter_text"
     - "rule-set:private_domain"
-    - "rule-set:cn_domain"
     - "rule-set:ollama"
     - "+.ts.net" # Tailnet MagicDNS 返回真实 IP，避免虚拟地址影响规则匹配
   default-nameserver: # 纯 IP DoT 引导解析，避免循环依赖

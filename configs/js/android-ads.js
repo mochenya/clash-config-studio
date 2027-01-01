@@ -66,7 +66,6 @@ const dnsConfig = {
   "fake-ip-filter": [
     "rule-set:fake_ip_filter_text",
     "rule-set:private_domain",
-    "rule-set:cn_domain",
     "rule-set:ollama",
   ],
   "default-nameserver": ["tls://223.5.5.5", "tls://223.6.6.6"],

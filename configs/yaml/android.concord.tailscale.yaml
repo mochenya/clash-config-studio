@@ -83,7 +83,6 @@ dns:
   fake-ip-filter: # Fake-IP 过滤列表 (直接返回真实IP的域名)
     - "rule-set:fake_ip_filter_text"
     - "rule-set:private_domain"
-    - "rule-set:cn_domain"
     - "rule-set:ollama"
   default-nameserver: # 纯 IP DoT 引导解析，避免循环依赖
     - "tls://223.5.5.5#DIRECT"
